@@ -1,33 +1,27 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Chandan MHJ: AI Engineer, Data scientist. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “hiree mee : )”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Chandan Murthy: I am a motivated Artificial Intelligence and Data Science engineering student with a strong interest in building practical, ethical, and impactful technology. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Chandan MHJ</b> · AI Engineer, Data scientist</p>
-<p align="center"><a href="https://chandanmhj.in/"><img src="./assets/links/website.svg" alt="chandanmhj.in" height="28"></a> <a href="mailto:chandanmurthy05@gmail.com"><img src="./assets/links/email.svg" alt="chandanmurthy05@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/chandanmhj"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
-
-<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
-
-**In focus.** I'm a final-year AI and Data Science student in Bengaluru, graduating in 2027, looking for entry-level AI Engineer roles. I build with Python, LLM APIs and RAG, and I interned as a data analyst at Bluestock Fintech. My Portfolio is at chandanmhj.in
-
-**Currently hyperfocused on:** Getting good at data science and LLM systems, and applying for AI Engineer roles while I do it.
+<p align="center"><b>Chandan Murthy</b> · I am a motivated Artificial Intelligence and Data Science engineering student with a strong interest in building practical, ethical, and impactful technology. </p>
+<p align="center"><a href="https://chandanmhj.in/"><img src="./assets/links/website.svg" alt="chandanmhj.in" height="28"></a> <a href="mailto:chandanmurthy05@gmail.com"><img src="./assets/links/email.svg" alt="chandanmurthy05@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/chandan-murthy-b4534a29a?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/chandan._.mhj?igsh=bHc3YTB4Z3Q4cHJp"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
 #### Signal
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 1,861 contributions on 249 active days, biggest hyperfocus episode 11 days and 146 contributions. Longest streak 14 days, 3,673 stars, 1,830 followers, 12 years on GitHub. Languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 200 contributions on 58 active days, biggest hyperfocus episode 5 days and 20 contributions. Longest streak 3 days, 3 stars, 5 followers, 2 years on GitHub. Languages: Jupyter Notebook 57%, Python 38%, JavaScript 2%, TypeScript 2%, HTML 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 11 days and logged 146 contributions.
-- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Mon).
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 5 days and logged 20 contributions.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
 - **Dopamine by source:** language share by bytes across public repositories.
 - **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
@@ -36,9 +30,20 @@
 
 </details>
 
+#### Open tabs
+
+- `TAB 01` **[bitcoin_price_predictor](https://github.com/chandanmhj/bitcoin_price_predictor)** · bitcoin price predictor using binance websocket along with kafka for live streaming the data from the websocket along with spark for proccssing designed a simple dashboard using streamlit   
+  <sub>Python</sub>
+- `TAB 02` **[Blockchain_system_for_hospital_fund_management](https://github.com/chandanmhj/Blockchain_system_for_hospital_fund_management)** · A block chain system that provides a method to distribute funds among the hospital, this tracks the legitamacy of the payments along with the better way of payments  
+  <sub>TypeScript</sub>
+- `TAB 03` **[first_reponder_v2_updated](https://github.com/chandanmhj/first_reponder_v2_updated)** · new version with bug fixes and extra additions of features like nutriscan and hospital selector  
+  <sub>Python</sub>
+- `TAB 04` **[Nutriscan_v2](https://github.com/chandanmhj/Nutriscan_v2)** · an next version of nutriscan, that provides personalized responses  
+  <sub>Python</sub>
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for visiting I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
